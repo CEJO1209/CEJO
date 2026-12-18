@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Admisión - Colegio Inmaculada de la Merced</title>
+    <link rel="icon" href="https://inmaculadadelamerced.orgfree.com/imagenes/virgen_merced.gif" type="image/gif">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <header class="encabezado">
+            <h1>Colegio Emblemático Inmaculada de la Merced</h1>
+            <p class="lema">"Fe, Estudio y Trabajo" - Chimbote, Perú</p>
+        </header>
+
+        <nav class="navegacion" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Pagina_Historia.html">Nosotros</a></li>
+                <li><a href="Pagina_Vida_Academica.html">Propuesta Educativa</a></li>
+                <li><a href="Pagina_Galeria_Multimedia.html">Galería Multimedia</a></li>
+                <li><a href="Pagina_Contacto.html" class="activo">Admisión y Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="contenido-grid">
+            <main>
+                <section class="tarjeta">
+                    <h2>Formulario de Registro y Admisión 2026</h2>
+                    <article>
+                        <p>Complete el siguiente formulario para registrar la preinscripción de su hijo o enviar una consulta a la dirección del colegio:</p>
+
+                        <form class="formulario" action="#" method="post">
+                            <fieldset>
+                                <legend>Datos del Apoderado</legend>
+
+                                <div class="campo">
+                                    <label for="apoderado">Nombres y Apellidos:</label>
+                                    <input type="text" id="apoderado" name="apoderado" placeholder="Ej. Juan Pérez López" required maxlength="60">
+                                </div>
+
+                                <div class="campo">
+                                    <label for="correo">Correo Electrónico:</label>
+                                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                                </div>
+
+                                <div class="campo">
+                                    <label for="telefono">Número Telefónico / Celular:</label>
+                                    <input type="tel" id="telefono" name="telefono" placeholder="987654321" required maxlength="9" pattern="[0-9]{9}">
+                                </div>
+                            </fieldset>
+
+                            <fieldset>
+                                <legend>Datos del Postulante</legend>
+
+                                <div class="campo">
+                                    <label for="estudiante">Nombres del Estudiante:</label>
+                                    <input type="text" id="estudiante" name="estudiante" placeholder="Ej. Carlos Pérez" required maxlength="60">
+                                </div>
+
+                                <div class="campo">
+                                    <label for="nacimiento">Fecha de Nacimiento:</label>
+                                    <input type="date" id="nacimiento" name="nacimiento" required>
+                                </div>
+
+                                <div class="campo">
+                                    <label for="grado">Grado de Secundaria al que Postula:</label>
+                                    <select id="grado" name="grado" required>
+                                        <option value="">-- Seleccione un grado --</option>
+                                        <option value="1">1° Año de Secundaria</option>
+                                        <option value="2">2° Año de Secundaria</option>
+                                        <option value="3">3° Año de Secundaria</option>
+                                        <option value="4">4° Año de Secundaria</option>
+                                        <option value="5">5° Año de Secundaria</option>
+                                    </select>
+                                </div>
+
+                                <div class="campo">
+                                    <label>Turno de Preferencia:</label>
+                                    <div class="opciones-linea">
+                                        <label for="manana">
+                                            <input type="radio" id="manana" name="turno" value="mañana" required>
+                                            Mañana
+                                        </label>
+                                        <label for="tarde">
+                                            <input type="radio" id="tarde" name="turno" value="tarde">
+                                            Tarde
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="campo">
+                                    <label>Marque los documentos adjuntos entregados:</label>
+                                    <div class="opciones-columna">
+                                        <label for="dni">
+                                            <input type="checkbox" id="dni" name="docs[]" value="dni">
+                                            Copia DNI
+                                        </label>
+                                        <label for="libreta">
+                                            <input type="checkbox" id="libreta" name="docs[]" value="libreta">
+                                            Libreta de Notas
+                                        </label>
+                                        <label for="conducta">
+                                            <input type="checkbox" id="conducta" name="docs[]" value="conducta">
+                                            Constancia de Conducta
+                                        </label>
+                                    </div>
+                                </div>
+                            </fieldset>
+
+                            <div class="grupo-botones">
+                                <button type="submit" class="btn-enviar">Enviar Registro</button>
+                                <button type="reset" class="btn-limpiar">Restablecer Formulario</button>
+                            </div>
+                        </form>
+                    </article>
+                </section>
+
+                <section class="tarjeta">
+                    <h3>Horarios de Atención - Secretaría</h3>
+                    <div class="tabla-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Días de Atención</th>
+                                    <th>Horario Mañana</th>
+                                    <th>Horario Tarde</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Lunes a Viernes</td>
+                                    <td>08:00 a.m. - 01:00 p.m.</td>
+                                    <td>02:30 p.m. - 05:00 p.m.</td>
+                                </tr>
+                                <tr>
+                                    <td>Sábados</td>
+                                    <td>09:00 a.m. - 12:00 m.</td>
+                                    <td>Sin atención</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="barra-lateral">
+                <h3>Ubicación y Contacto</h3>
+                <div class="dato-contacto">
+                    <strong>Dirección:</strong>
+                    Av. José Pardo S/N, Chimbote, Áncash, Perú.
+                </div>
+                <div class="dato-contacto">
+                    <strong>Teléfono:</strong>
+                    (043) 32-1456
+                </div>
+                <div class="dato-contacto">
+                    <strong>Correo Institucional:</strong>
+                    informes@inmaculadachimbote.edu.pe
+                </div>
+            </aside>
+        </div>
+
+        <footer class="pie-pagina">
+            <p>&copy; 2026 Colegio Emblemático Inmaculada de la Merced - Av. Pardo S/N, Chimbote, Perú.</p>
+            <p class="autor">Elaborado por: Cesar Joaquin Obando Flores</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
